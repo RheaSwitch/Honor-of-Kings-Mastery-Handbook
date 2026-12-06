@@ -1,0 +1,15 @@
+# 只放安装包，源码不提交
+index.html
+android/
+
+# 签名文件
+*.keystore
+*.jks
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log
